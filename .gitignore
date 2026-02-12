@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.h5
+*.model
+*.ckpt
+*.log
+venv/
+.env
+.ipynb_checkpoints/
